@@ -6,17 +6,18 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3F3B06002F4E2F6200F08D09 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3F3B05FC2F4E2F6200F08D09 /* Assets.xcassets */; };
+		3F3B06012F4E2F6200F08D09 /* ClockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F3B05FD2F4E2F6200F08D09 /* ClockApp.swift */; };
+		3F3B06022F4E2F6200F08D09 /* LandingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F3B05FE2F4E2F6200F08D09 /* LandingView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3F3B05EB2F4E2EAF00F08D09 /* ClockApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClockApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F3B05FC2F4E2F6200F08D09 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3F3B05FD2F4E2F6200F08D09 /* ClockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockApp.swift; sourceTree = "<group>"; };
+		3F3B05FE2F4E2F6200F08D09 /* LandingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandingView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		3F3B05ED2F4E2EAF00F08D09 /* ClockApp */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ClockApp;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		3F3B05E82F4E2EAF00F08D09 /* Frameworks */ = {
@@ -32,7 +33,7 @@
 		3F3B05E22F4E2EAF00F08D09 = {
 			isa = PBXGroup;
 			children = (
-				3F3B05ED2F4E2EAF00F08D09 /* ClockApp */,
+				3F3B05FF2F4E2F6200F08D09 /* Clock */,
 				3F3B05EC2F4E2EAF00F08D09 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +44,32 @@
 				3F3B05EB2F4E2EAF00F08D09 /* ClockApp.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		3F3B05FB2F4E2F6200F08D09 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		3F3B05FF2F4E2F6200F08D09 /* Clock */ = {
+			isa = PBXGroup;
+			children = (
+				3F3B05FD2F4E2F6200F08D09 /* ClockApp.swift */,
+				3F3B06032F4E2F8400F08D09 /* Views */,
+				3F3B05FB2F4E2F6200F08D09 /* Preview Content */,
+				3F3B05FC2F4E2F6200F08D09 /* Assets.xcassets */,
+				3F3B05FE2F4E2F6200F08D09 /* LandingView.swift */,
+			);
+			path = Clock;
+			sourceTree = "<group>";
+		};
+		3F3B06032F4E2F8400F08D09 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +86,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				3F3B05ED2F4E2EAF00F08D09 /* ClockApp */,
 			);
 			name = ClockApp;
 			packageProductDependencies = (
@@ -109,6 +133,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3F3B06002F4E2F6200F08D09 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +144,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3F3B06012F4E2F6200F08D09 /* ClockApp.swift in Sources */,
+				3F3B06022F4E2F6200F08D09 /* LandingView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
